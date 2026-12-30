@@ -1,0 +1,27 @@
+Academic verification only
+
+This notice applies to the original code, configurations, experimental data,
+analysis scripts, trained model weights and documentation contributed by the
+research team. Copyright remains with the respective rights holders.
+
+The rights holders permit downloading the materials and using them locally
+for academic verification of the reported research. This includes making the
+local copies, running the code, loading the weights and recomputing the
+results as necessary for that purpose.
+
+Any other use requires separate prior permission from the relevant rights
+holders. In particular, this notice grants no general permission to redistribute
+the files, publish modified versions, use them commercially, or use the data
+or weights to train other models for unrelated purposes.
+
+These conditions do not restrict rights granted by applicable law or by
+platform terms, including viewing and forking public repositories on GitHub.
+The terms covering repository metadata are separate from this notice.
+
+Third-party materials retain their original licenses and copyright notices.
+In particular, see assets/unitree_go2/LICENSE and
+assets/unitree_go2w_vendor/LICENSE. The upstream terms also apply to the
+corresponding third-party content used in the adapted simulation assets.
+
+For other uses, contact the rights holders through the paper's corresponding
+author. All other rights are reserved.
